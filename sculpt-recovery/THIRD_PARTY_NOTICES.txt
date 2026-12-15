@@ -1,0 +1,46 @@
+Pupazzetto prototype code: AGPL-3.0-only, as in the repository LICENSE.
+
+CGAL 6.2.1: https://github.com/CGAL/cgal/releases/tag/v6.2.1
+Actual CGAL Surface Mesh Simplification, Polygon Mesh Processing (planar patches,
+repair, autorefinement, distance), and 3D Alpha Wrapping are compiled unmodified.
+Higher-level packages are GPL-3.0-or-later; foundation packages are generally
+LGPL-3.0-or-later, as marked per header. No commercial-license exemption is used.
+CGAL's official licensing documentation:
+https://doc.cgal.org/6.2.1/Manual/license.html
+AGPLv3/GPLv3 combination permission is explicit in section 13 of the licenses;
+the combined prototype remains subject to AGPL project terms and the GPL terms
+continue to apply to CGAL portions. Distribution requires the applicable notices,
+license texts and complete corresponding source/rebuild materials; AGPL network
+source-offer obligations remain applicable to any later hosted application.
+Published builds provide the application and native wrapper source through the
+Source link in Settings. The source distribution supplies build scripts, version
+pins, CGAL source and applicable Boost, Eigen and Emscripten notices. The setup
+script fetches pinned upstream build inputs and verifies their checksums.
+
+Boost 1.89.0 headers: Boost Software License 1.0.
+https://archives.boost.io/release/1.89.0/source/
+Eigen 3.4.0: MPL-2.0 for the used core headers; retain COPYING.* and per-file
+notices from the source archive. https://gitlab.com/libeigen/eigen/-/tree/3.4.0
+Emscripten 4.0.23: MIT/University of Illinois-NCSA; LLVM/libc++ portions under
+Apache-2.0 with LLVM exceptions, and other runtime portions under their notices.
+https://github.com/emscripten-core/emsdk/tree/4.0.23
+Toolchain binaries are an isolated build dependency, not copied into the browser.
+
+Numerical build: -O3 -DNDEBUG, no fast-math, FP contraction disabled,
+CGAL_ALWAYS_ROUND_TO_NEAREST (CGAL's conservative nextafter interval expansion),
+optional GMP/MPFR/CORE disabled; CGAL's available header-only exact arithmetic
+backend remains enabled. No custom approximation replaces CGAL algorithms.
+Development assertions are absent in the normal release build; independent
+qualification/feature/serialization validators are retained. The release browser
+predicate smoke is checked against an independent exact BigInt oracle.
+
+Existing application dependencies: Manifold 3.5.0 Apache-2.0, Three 0.184.0 MIT,
+three-mesh-bvh 0.9.13 MIT, and existing application/Phase 1 dependencies. Their
+original licenses and the AGPL project license remain applicable. Source assets
+reuse the project's CC0 character provenance and actual Phase J STL evidence.
+No Phase J source or asset is modified.
+
+The browser computes locally in one dedicated Web Worker: CGAL C++/WASM plus
+existing JS/Manifold validators. GPU use is limited to comparison rendering.
+No geometry is uploaded or processed by an external service. No shared mutable
+geometry buffers are used between the UI, worker and native memory.

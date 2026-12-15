@@ -1,0 +1,28 @@
+{
+  "sourceCommit": "5730550f5d0129be8f20d556b42ffeeda82cd97c",
+  "basePath": "/",
+  "sourceArchiveUrl": "https://pupazzetto.github.io/source/pupazzetto-source-5730550f5d0129be8f20d556b42ffeeda82cd97c.zip",
+  "sourceArchiveSha256": "eaac26d61dacd301a6ecb18dac24a0795f9616a9b114ad3758e5d1c8e20f8a9d",
+  "vendorArchives": {
+    "CGAL-6.2.1-library.zip": {
+      "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/CGAL-6.2.1-library.zip",
+      "sha256": "db49ffa9d2c5a3386e0725983bf3478e3fd2ade43553f8fc3900e18554decd49"
+    },
+    "eigen-3.4.0.tar.gz": {
+      "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/eigen-3.4.0.tar.gz",
+      "sha256": "8586084f71f9bde545ee7fa6d00288b264a2b7ac3607b974e54d13e7162c1c72"
+    },
+    "emsdk-4.0.23.zip": {
+      "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/emsdk-4.0.23.zip",
+      "sha256": "0e18169a4dfe3e25f0e864c43480e10772f7736e00b50b7b4cffe2a375212961"
+    },
+    "occt-6e1fe65.zip": {
+      "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/occt-6e1fe65.zip",
+      "sha256": "5df5f44ab62236d5b2bd0f6ce1eb513acec63a23af25a926da988c25eb3aacef"
+    },
+    "occt-wasm-v3.6.1.zip": {
+      "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/occt-wasm-v3.6.1.zip",
+      "sha256": "122a4eae1055a62680e6746f00b7a7b4a4745a617ef7da65c72847b6bc2bf76b"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+Pupazzetto stylized modular character parts
+
+Source: Blender Studio Human Base Meshes v1.4.1
+https://www.blender.org/download/demo-files/#assets
+Archive: human-base-meshes-bundle-v1.4.1.zip
+SHA-256: 811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515
+
+Author in source asset metadata: Paul Kotelevets
+License in both selected source collections: CC0
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+Only these separate modular primitive collections were converted:
+Body Male - Primitve (Stylized) (49 parts; original source spelling)
+Body Female - Primitive (Stylized) (51 parts)
+
+No full-body stylized or realistic human basemesh, realistic primitive family,
+skeleton, armature, skin weights, or other source variant is bundled.
+
+Offline conversion: scripts/pose-asset-audit.py and tests/poseAssetAudit.
+Blender 4.2.23 LTS; evaluated original level-2 Subdivision Surface modifiers;
+world transform/winding baked; Z-up meters to Y-up millimeters, 100 mm height.
+Indexed Float32 coordinates and Uint16 faces; no decimation, repair or remeshing.
+
+Original source pack: modular-kit.json.gz, 2760925 bytes
+SHA-256: aad7175cd7d252ecb3c31e99adac1c67a8a90569f0fa3d91f7702b91934ba248
+Per-part counts, dimensions, volumes, source names and hashes:
+docs/pose-rigid-evidence/native-assets.json
+
+The source archive and Blender executable are not distributed with the app.
+This asset provenance does not change the application's AGPL-3.0-only license.
+
+Phase J final-resume derivative (2026-11-20), asset version 13:
+{
+  "sourcePackSHA256": "6171a924ed0c58dd31ebff7b8808b230640c466a193fd81c35afa5df83fee7fb",
+  "originalPackSHA256": "aad7175cd7d252ecb3c31e99adac1c67a8a90569f0fa3d91f7702b91934ba248",
+  "method": "MeshLab curvature-adaptive isotropic surface remeshing: split/collapse/flip/tangential relax/reproject; protected creases; constrained symmetry half boundary; exact paired mirrors",
+  "facialConstraints": "Retain the reference brow/eye-socket patch; conforming projected refinement of the material eyeball/lid junction; remove eyeball back hemisphere and fill the enclosed lid pocket, preserving the complete union exterior",
+  "tool": "pymeshlab==2025.7.post1",
+  "extremities": "one immutable canonical hand definition (palm plus 14 separate phalanges); one foot base plus five distinct canonical toes; shared by both sexes with independent instance transforms; no source toe/foot union",
+  "reproduce": "node scripts/phase-j-remesh-assets.mjs",
+  "followup": {
+    "baselineSHA256": "ec0e50adf4386de86bef06e7715672568794f7645c6fc3ee42625d53eb969eb5",
+    "method": "One curvature-adaptive projected surface remesh per canonical resource; 18% longer region-specific edges; tight surface-distance envelope; female canonical wrist/ankle landmark calibration through parent asset frames",
+    "reproduce": "node scripts/phase-j-extremity-optimize.mjs"
+  },
+  "feet": {
+    "baselineSHA256": "70b0c834ad22de4cb63cfb873d6d2394b8ab62257d4ab3e59ec64062f9b15ef3",
+    "operation": "Genuine Boolean union of v12 base plus existing toes, with modest per-toe width and length scaling; no filler; one connected genus-zero source per foot",
+    "toeWidthFactor": 1.28,
+    "toeLengthFactor": 1.025,
+    "reproduce": "node scripts/phase-j-foot-fusion.mjs"
+  }
+}
+
+man: 50 parts, 51854 source triangles, 26027 indexed source vertices
+woman: 50 parts, 53614 source triangles, 26907 indexed source vertices
+Display normals are derived from exact shared vertices, without moving printable coordinates.
+Bytes: 831404; SHA-256: fdd35770a9bc70a8bdcae323906f8aca74b0d0d0cdeb6aa484b0e149f0ba2919
+Reproduce: scripts/phase-j-foot-fusion.mjs (pinned accepted v12 source; true toe-volume fusion, retained body/hands and ankle frames).
+Current evidence: docs/phase-j-foot-fusion-evidence/.
+
+Phase J hand closure v14 (2026-11-23): same CC0 canonical hand resources shared across both sexes, source alignment and asymmetric distal pads; body/face/feet unchanged.
+Reproduce: scripts/phase-j-hand-{baseline,open,static,install}.mjs
+SHA-256: 6b8f143fc81aa65724b5be6485aaf70dceb8f6c21acd92647fda052192f3d23b
+
+Phase J hand refinement v15 (2026-11-24): targeted digit-bank coverage; original phalanx shafts plus shallow axial cut-face caps with unchanged transverse footprint; original thenar thumb registration and axial frame. Fourteen independent phalanx solids, same CC0 provenance; palm/body/face/feet unchanged.
+Reproduce: node scripts/phase-j-hand-refinement-generate.mjs --check
+SHA-256: 74eabdbcb2b1efac2a576cf0c79c7130905021ab3ce6d8a6f7d1c1cd4b02b3d9
+
+Original-resolution restoration: verified CC0 indexed source recovered from
+e1e7f1b (original pack SHA-256 above). Fifteen body/face roles per variant
+use original Blender topology, or qualified fusions of original parts.
+Current frames, hierarchy, posed hands, fused feet, head and shaped eye
+features are retained. Right-side restoration mirrors the left source.
+Reproduce with node scripts/restore-character-resolution.mjs.
+
+Current man: 75,926 triangles / 38,063 indexed vertices.
+Current woman: 86,750 triangles / 43,475 indexed vertices.
+Current pack SHA-256: 1304d5dcc299936665c9cbeb8c51b7b00754ad8041d9fd55c118145c51ee14d1
