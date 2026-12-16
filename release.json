@@ -1,8 +1,9 @@
 {
-  "sourceCommit": "5730550f5d0129be8f20d556b42ffeeda82cd97c",
+  "sourceCommit": "69ef2165019fbca8e23fe5ebc15d2ef1958a6cd8",
   "basePath": "/",
-  "sourceArchiveUrl": "https://pupazzetto.github.io/source/pupazzetto-source-5730550f5d0129be8f20d556b42ffeeda82cd97c.zip",
-  "sourceArchiveSha256": "eaac26d61dacd301a6ecb18dac24a0795f9616a9b114ad3758e5d1c8e20f8a9d",
+  "sourceArchiveUrl": "https://pupazzetto.github.io/source/pupazzetto-source-69ef2165019fbca8e23fe5ebc15d2ef1958a6cd8.zip",
+  "sourceArchiveSha256": "49690a23661163a2ae6b8f9c315afa85723f991afca3466f1a8c14a65b6078a3",
+  "nodeVersion": "v24.22.0",
   "vendorArchives": {
     "CGAL-6.2.1-library.zip": {
       "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/CGAL-6.2.1-library.zip",
@@ -23,6 +24,13 @@
     "occt-wasm-v3.6.1.zip": {
       "url": "https://raw.githubusercontent.com/pupazzetto/pupazzetto-dev/2cb3f7f55a4a55133b595fa1c367e9cdd1fedc80/source/vendor/occt-wasm-v3.6.1.zip",
       "sha256": "122a4eae1055a62680e6746f00b7a7b4a4745a617ef7da65c72847b6bc2bf76b"
+    },
+    "boost_1_89_0.tar.bz2": {
+      "url": "https://archives.boost.io/release/1.89.0/source/boost_1_89_0.tar.bz2",
+      "sha256": "85a33fa22621b4f314f8e85e1a5e2a9363d22e4f4992925d4bb3bc631b5a0c7a"
     }
+  },
+  "previousSourceArchives": {
+    "pupazzetto-source-5730550f5d0129be8f20d556b42ffeeda82cd97c.zip": "eaac26d61dacd301a6ecb18dac24a0795f9616a9b114ad3758e5d1c8e20f8a9d"
   }
 }
